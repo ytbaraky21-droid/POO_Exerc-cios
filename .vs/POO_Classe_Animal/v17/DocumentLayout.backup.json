@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Programa\u00E7\u00E3o Orientada \u00E0 Objeto\\POO_Classe_Animal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DED10D9C-680C-43A1-9C6A-385E66E4B784}|POO_Classe_Animal\\POO_Classe_Animal.csproj|c:\\programa\u00E7\u00E3o orientada \u00E0 objeto\\poo_classe_animal\\poo_classe_animal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED10D9C-680C-43A1-9C6A-385E66E4B784}|POO_Classe_Animal\\POO_Classe_Animal.csproj|solutionrelative:poo_classe_animal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Programa\u00E7\u00E3o Orientada \u00E0 Objeto\\POO_Classe_Animal\\POO_Classe_Animal\\Program.cs",
+              "RelativeDocumentMoniker": "POO_Classe_Animal\\Program.cs",
+              "ToolTip": "C:\\Programa\u00E7\u00E3o Orientada \u00E0 Objeto\\POO_Classe_Animal\\POO_Classe_Animal\\Program.cs",
+              "RelativeToolTip": "POO_Classe_Animal\\Program.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAowG8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T22:50:59.151Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
